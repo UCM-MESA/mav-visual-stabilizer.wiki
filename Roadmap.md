@@ -2,8 +2,8 @@
 
 
 1. MAVROS https://github.com/UCM-ME190/MavRos-takeoff-n-land
-2. Find XYZ in simulator
-3. Pass XYZ to PX4 https://dev.px4.io/en/ros/external_position_estimation.html
+2. Find location coordinates in simulator
+3. Pass location coordinates to PX4 https://dev.px4.io/en/ros/external_position_estimation.html
                    https://dev.px4.io/en/advanced/fake_gps.html
 
 
