@@ -2,6 +2,7 @@
 
 
 1. MAVROS https://github.com/UCM-ME190/MavRos-takeoff-n-land
+   Ran into compiling issue - need to install ProtoBuf (see https://gist.github.com/samklr/0b8a0620f82005e7f556)
 2. Find location coordinates in simulator
 3. Pass location coordinates to PX4 by mavros using http://wiki.ros.org/mavros_extras#vision_pose_estimate
   Additional reference: https://dev.px4.io/en/ros/external_position_estimation.html
