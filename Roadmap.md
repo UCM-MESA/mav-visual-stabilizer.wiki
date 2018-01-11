@@ -19,3 +19,7 @@ https://github.com/raulmur/ORB_SLAM2/tree/master/src
 # Class to learn: 
 1. https://courses.edx.org/courses/course-v1:TUMx+AUTONAVx+2T2015/course/ 
    https://www.youtube.com/watch?v=YT8pnN8lwxA&index=1&list=PLTBdjV_4f-EKBCUs1HmMtsnXv4JUoFrzg
+
+
+# Add RGB-D Sensor on model for SLAM
+
